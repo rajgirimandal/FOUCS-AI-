@@ -167,7 +167,7 @@ Founder & Developer — FOCUS AI
 
 GitHub: [@rajgirimandal](https://github.com/rajgirimandal)
 
-## Frontend Devloper
+## Frontend Developer
 
 *Biswarup Dey*
 
@@ -177,7 +177,7 @@ GitHub: [@lokougaamerdev](https://github.com/lokouGaamerDev)
 
 Website: [BiswarupDey](https://lokougaamerdev.github.io/BiswarupDey)
 
-## Second Devloper
+## Second Developer
 
 *Abhinav Kumhar*
 
