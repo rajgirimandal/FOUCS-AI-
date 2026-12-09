@@ -171,7 +171,7 @@ GitHub: [@rajgirimandal](https://github.com/rajgirimandal)
 
 *Biswarup Dey — FOCUS AI
 
-Frontend devloper 
+Frontend Developer 
 
 GitHub: [@lokougaamerdev](https://github.com/lokouGaamerDev)
 
