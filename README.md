@@ -169,9 +169,9 @@ GitHub: [@rajgirimandal](https://github.com/rajgirimandal)
 
 ## Frontend Devloper
 
-*Biswarup Dey — FOCUS AI
+*Biswarup Dey*
 
-Frontend Developer 
+Frontend Developer  — FOCUS AI
 
 GitHub: [@lokougaamerdev](https://github.com/lokouGaamerDev)
 
@@ -179,7 +179,7 @@ Website: [BiswarupDey](https://lokougaamerdev.github.io/BiswarupDey)
 
 ## Second Devloper
 
-*Abhinav Kumhar
+*Abhinav Kumhar*
 
 Co-Founder & Developer — FOCUS AI
 
